@@ -7,7 +7,7 @@ docker exec -t zaggo-postgres pg_dump -U darrenmo -s zaggo_core > db/schema.sql
 and commit changes to github
 
 
-
+---
 
 To make database schema locally do:
 
