@@ -1,0 +1,21 @@
+# Environment variables
+.env
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Large DB dumps
+*.sql
+*.dump
+
+!db/schema.sql
+
+# Node (future-proofing)
+node_modules/
+
+# VSCode
+.vscode/
