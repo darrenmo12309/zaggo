@@ -17,3 +17,12 @@ cd zaggo
 docker compose up -d
 docker exec -i zaggo-postgres \ psql -U darrenmo -d zaggo_core < db/schema.sql
 ```
+
+--- 
+
+Start database:
+
+```
+docker compose up -d
+docker exec -it zaggo-postgres psql -U darrenmo -d zaggo_core
+```
